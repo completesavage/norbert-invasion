@@ -10,6 +10,8 @@ A silly Norbert mod for the **Xbox app version on PC**: hire Norberts to restock
 
 To update later, close the game and run the same file again. Only changed files are downloaded, and your settings and customers are kept. Files it replaces are backed up in r2modman's `ShiftAtMidnight/profile-backups` folder.
 
+If the setup says it can't find the game but you installed it from the Xbox app, choose Yes to carry on. It doesn't need to know where the game is.
+
 Windows may say the file is from an unknown publisher, because it isn't signed.
 
 ## Good to know
