@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "0.6.1",
+  "version": "0.7.0",
   "page": "https://github.com/completesavage/norbert-invasion",
   "notes": [
-    "Stockers fill every shelf now, also the one they always skipped",
-    "Name tags over your Norberts",
-    "New NORBERTS computer page"
+    "Online: friends see your Norberts, all events, and can use the NORBERTS tab",
+    "The setup works for the Steam version too",
+    "Norberts you let go really leave now"
   ],
   "parts": [
     {
@@ -398,8 +398,9 @@
     },
     {
       "id": "xboxfix",
+      "only": "xbox",
       "name": "the Xbox fixes",
-      "url": "https://raw.githubusercontent.com/completesavage/norbert-invasion/main/files/xbox-fix-1.zip",
+      "url": "https://raw.githubusercontent.com/completesavage/norbert-invasion/main/files/xbox-fix-2.zip",
       "sha256": "86ed780e7ba53a36196f27141c3d41a359da0a200d4a0cfaad4dbc4f747c7fc2",
       "size": 12340,
       "keep": false,
@@ -438,7 +439,7 @@
     {
       "id": "start",
       "name": "the first settings",
-      "url": "https://raw.githubusercontent.com/completesavage/norbert-invasion/main/files/settings-1.zip",
+      "url": "https://raw.githubusercontent.com/completesavage/norbert-invasion/main/files/settings-2.zip",
       "sha256": "6d2cf398751ff36f448b0bb6aa9330d602d19143375d661ecf29b147da8eac7a",
       "size": 5522,
       "keep": true,
@@ -457,9 +458,9 @@
     {
       "id": "norbert",
       "name": "the Norbert mod",
-      "url": "https://raw.githubusercontent.com/completesavage/norbert-invasion/main/files/norbert-0.6.1.zip",
-      "sha256": "0ca389274333685d70fef3ed440aa6c025b66298db4d28243f05069ac9941f15",
-      "size": 14188032,
+      "url": "https://raw.githubusercontent.com/completesavage/norbert-invasion/main/files/norbert-0.7.0.zip",
+      "sha256": "a3a6309b9c6648ef2a470d8201f14d9e3cc866ed3b4d66d647761764528660c1",
+      "size": 14204933,
       "keep": false,
       "clean": "BepInEx/plugins/NorbertInvasion",
       "rules": [
@@ -469,7 +470,7 @@
         }
       ],
       "files": {
-        "BepInEx/plugins/NorbertInvasion/NorbertInvasion.dll": "e1330ddd991547d9f5a81618addd17cd474a01ae98694195799f024e3ae0e32a",
+        "BepInEx/plugins/NorbertInvasion/NorbertInvasion.dll": "a8f8d86a7867b793c91113997a027ef6d022f36d46a74785ac479a7be3bc96bb",
         "BepInEx/plugins/NorbertInvasion/Costumes/01 Disco Norbert.jpg": "de19ac1b5e88a9a00f5d0b638784bb0661db58199459085e7e57e446ba0b5997",
         "BepInEx/plugins/NorbertInvasion/Costumes/02 King Norbert.jpg": "53841c6b9b9356ff2a7f451d4a9a9a0ddd48d5150c0887186c90cb485cb811cb",
         "BepInEx/plugins/NorbertInvasion/Costumes/03 Evil Overlord Norbert.jpg": "ec17c6b354a384d9b163813559633a9fac8623348aa25db210b368f42b4fb25a",
