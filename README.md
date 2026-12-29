@@ -1,6 +1,6 @@
 # Norbert Invasion for Shift At Midnight
 
-A silly Norbert mod for the **Xbox app and Steam versions on PC**: hire Norberts to restock and clean, start Norbert events, build your own customers, and turn everyone into Norbert.
+A silly Norbert mod for the **Xbox app and Steam versions on PC**: hire Norberts to restock and clean, start Norbert events, build your own customers, catch the doppelgangers, and turn everyone into Norbert. Models and costumes are low poly with hard pixels, like the game itself.
 
 ## Install or update
 
@@ -20,5 +20,6 @@ Windows may say the file is from an unknown publisher, because it isn't signed.
 - Support for the Steam version is new and has not been tested in the game yet. Overtime itself was made for Steam, so there it is installed unchanged.
 - Customers you build yourself only look right for the host.
 - The setup downloads [Overtime by Vippy](https://thunderstore.io/c/shift-at-midnight/p/Vippy/Overtime/), Mod Settings Menu and its language add-on by Ice_Box_Studio_SAM, PermArsenal by DirectProg and BepInEx from Thunderstore, then, for the Xbox app version only, adjusts Overtime and Mod Settings Menu on your computer so they run there. This is unofficial: please don't ask those authors for help with it.
+- Norbert's laughs are made on your own computer from the laugh in your copy of the game. No game audio is included here.
 - Norbert's voice was made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0).
 - Fan-made, not connected to the makers of the game.
